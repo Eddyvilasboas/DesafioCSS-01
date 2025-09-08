@@ -1,225 +1,195 @@
-@font-face {
-    font-family: 'Raleway';
-    scr: url('../assets/fonts/Raleway/static/Raleway-Regular.ttf')
-}
-/* RESET */
+/* Reset básico e padrão de fontes */
 * {
-    font-family: 'Raleway', sans-serif;
-    box-sizing: border-box;
-    margin: 0;
+    font-family: 'Raleway', sans-serif; /* Define a fonte padrão para todo o site */
+    box-sizing: border-box; /* Inclui padding e border no cálculo da largura/altura */
+    margin: 0; /* Remove margens padrão dos elementos */
 }
 
+/* Estilização do body */
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background-color: #000;
-  color: #fff;
-  line-height: 1.5;
+    background-color: black; /* Fundo preto para a página */
 }
-img {
-    overflow-clip-margin: content-box;
-    overflow: clip;
+
+/* Estilização dos títulos h2 */
+h2 {
+    font-size: 2rem; /* Tamanho da fonte */
+    color: #33A8DB; /* Cor azul clara */
+    font-weight: bold; /* Negrito */
+    letter-spacing: 4px; /* Espaçamento entre letras */
+    text-transform: uppercase; /* Todas as letras maiúsculas */
+    margin-bottom: 24px; /* Espaço abaixo do título */
 }
+
+/* Estilização dos parágrafos */
 p {
-    color: white;
-    display: block;
-    margin-block-start: 1em;
-    margin-block-end: 1em;
-    margin-inline-start: 0px;
-    margin-inline-end: 0px;
-    unicode-bidi: isolate;
+    color: white; /* Texto branco */
 }
-h1 {
-    display: block;
-    font-size: 2em;
-    margin-block-start: 0.67em;
-    margin-block-end: 0.67em;
-    margin-inline-start: 0px;
-    margin-inline-end: 0px;
-    font-weight: bold;
-    unicode-bidi: isolate;
+
+/* Estilização das seções */
+section {
+    margin: 100px auto; /* Espaço acima e abaixo e centraliza horizontalmente */
 }
-/* ====== BANNER ====== */
+
+@font-face {
+  font-family: 'RalewayItalic';
+  src: url('/assets/fonts/Raleway/static/Raleway-Thin.ttf') format('truetype');
+  
+}
+/* Banner principal */
 .banner {
-  background-image: linear-gradient(rgba(0, 0, 0, .6), rgba(49, 168, 221, .2), rgba(0, 0, 0, .6)), url(../images/banner.png);
-    background-size: cover;
-    background-repeat: no-repeat;
-    height: 600px;
-    padding-top: 60px;
-    border-buttom: 1px solid #33A8DB80;    
+    background-image: linear-gradient(
+        rgba(0, 0, 0, .6),
+        rgba(49, 168, 221, .2),
+        rgba(0, 0, 0, .6)
+    ), url(/assets/images/banner.png); /* Gradiente + imagem de fundo */
+    background-size: cover; /* Imagem cobre todo o container */
+    background-repeat: no-repeat; /* Não repete a imagem */
+    height: 600px; /* Altura do banner */
+    padding-top: 60px; /* Espaço interno superior */
+    border-bottom: 1px solid #33A8DB80; /* Linha sutil azul no final do banner */
 }
+
+/* Conteúdo do banner */
 .banner .banner-content {
-    color: white;
-    width: 600px;
-    margin: auto;
-    text-align: center;
-}
-.banner .logo {
-    background-color: rgba(0, 0, 0, .2);
-    height: 260px;
-    width: 260px;
-    margin: auto;
-    border-radius: 50%;
-    padding: 16px;
-    margin-bottom: 16px;
+    color: white; /* Texto branco */
+    width: 600px; /* Largura fixa do conteúdo */
+    margin: auto; /* Centraliza horizontalmente */
+    text-align: center; /* Texto centralizado */
 }
 
-.banner .logo img {
-    margin: auto;
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-}
+/* Título dentro do banner */
 .banner h1 {
-    font-size: 2.5rem;
-    font-weight: 900;
-    text-transform: uppercase;
-    color: transparent;
-    background: -webkit-linear-gradient(#33A8DB, #1472B7);
-    background-clip: text;
-    -webkit-background-clip: text;
+    font-size: 2.5rem; /* Tamanho grande */
+    font-weight: 900; /* Muito negrito */
+    text-transform: uppercase; /* Letras maiúsculas */
+    color: transparent; /* Cor transparente para mostrar o background-clip */
+    background: -webkit-linear-gradient(#33A8DB, #1472B7); /* Degradê azul no texto */
+    background-clip: text; /* Recorta o background no formato do texto */
+    -webkit-background-clip: text; /* Compatibilidade com WebKit */
 }
+
+/* Parágrafo do banner */
 .banner p {
-  font-size: 20px;
-  margin: 16px 0 24px;
-  white-space: nowrap; 
-}
-.banner-content h1 {
-  font-size: 2.5rem;
-  margin-bottom: 15px;
-  text-transform: uppercase;
+    font-size: 1.25rem; /* Tamanho da fonte do parágrafo */
+    margin: 16px 0 24px; /* Espaçamento em cima e embaixo */
+} 
+
+/* Logo do banner */
+.banner .logo {
+    background-color: rgba(0, 0, 0, .2); /* Fundo semi-transparente */
+    height: 260px; /* Altura da logo */
+    width: 260px; /* Largura da logo */
+    margin: auto; /* Centraliza horizontalmente */
+    border-radius: 50%; /* Deixa circular */
+    padding: 16px; /* Espaço interno */
+    margin-bottom: 16px; /* Espaço abaixo da logo */
 }
 
-.banner-content p {
-  font-size: 1.2rem;
-  max-width: 600px;
-  margin: 0 auto 20px;
+/* Imagem dentro da logo */
+.banner .logo img {
+    margin: auto; /* Centraliza a imagem */
+    width: 100%; /* Ocupa toda a largura do container */
+    height: 100%; /* Ocupa toda a altura do container */
+    object-fit: contain; /* Mantém proporção sem cortar */
 }
 
-.banner-content button {
-  background: transparent;
-  border: 2px solid #1572B6;
-  color: #fff;
-  padding: 12px 24px;
-  font-size: 1rem;
-  font-weight: bold;
-  text-transform: uppercase;
-  cursor: pointer;
-  transition: all 0.3s ease;
-}
+/* Botão dentro do banner */
 .banner .banner-content button {
-    color: #31A8DD;
-    font-size: 1rem;
-    font-weight: bold;
-    padding: 16px 32px;
-    text-transform: uppercase;
-    letter-spacing: 4px;
-    background-color: transparent;
-    border-image: linear-gradient(#3BA1CD, #1572B7);
-    border-image-slice: 10;
-    border-radius: 30px;
-}
-.banner-content button:hover {
-  background: #1572B6;
-  transform: scale(1.05);
+    color: #31A8DD; /* Cor do texto do botão */
+    font-size: 1rem; /* Tamanho da fonte */
+    font-weight: bold; /* Negrito */
+    padding: 16px 32px; /* Espaçamento interno */
+    text-transform: uppercase; /* Letras maiúsculas */
+    letter-spacing: 4px; /* Espaçamento entre letras */
+    background-color: transparent; /* Fundo transparente */
+    border-image: linear-gradient(#3BA1CD, #1572B7); /* Gradiente na borda */
+    border-image-slice: 10; /* Define as fatias da imagem da borda */
+    border-radius: 30px; /* Bordas arredondadas */
 }
 
-/* ====== COURSE CONTENT ====== */
+/* Conteúdo do curso */
 #course-content {
-  padding: 60px 20px;
-  text-align: center;
-  background: #111;
+    width: 800px; /* Largura fixa */
+    text-align: center; /* Centraliza texto */
 }
 
-#course-content h2 {
-  font-size: 2rem;
-  margin-bottom: 20px;
+/* Lista de módulos */
+#course-content .modules-list {
+    margin: 24px 0; /* Espaçamento acima e abaixo da lista */
 }
 
-#course-content p {
-  max-width: 700px;
-  margin: 0 auto 40px;
-  font-size: 1.1rem;
+/* Cada módulo */
+#course-content .modules-list .module {
+    color: white; /* Texto branco */
+    width: 530px; /* Largura do módulo */
+    margin: 0 auto 24px; /* Centraliza e adiciona espaçamento inferior */
+    border: 1px solid #33A8DB; /* Borda azul */
+    background-color: #252525; /* Fundo escuro */
+    padding: 16px; /* Espaço interno */
+    border-radius: 100px; /* Bordas arredondadas */
+    box-shadow: inset -5px 6px 8px rgba(0, 0, 0, .7); /* Sombra interna para profundidade */
 }
 
-.modules-list {
-  max-width: 600px;
-  margin: 0 auto;
+/* Span dentro do módulo */
+#course-content .modules-list .module span {
+    color: #33A8DB; /* Destaca texto em azul */
 }
 
-.module {
-  background: #222;
-  padding: 15px;
-  margin-bottom: 15px;
-  border-radius: 8px;
-  text-align: left;
-}
-
-.module span {
-  color: #1572B6;
-  font-weight: bold;
-}
-
-/* ====== TRANSFORM WORLD ====== */
+/* Seção "Transform the World" */
 #transform-world {
-  background: url("assets/images/woman-code.png") center/cover fixed no-repeat;
-  padding: 120px 20px;
-  text-align: center;
+    height: 560px; /* Altura da seção */
+    background-size: cover; /* Imagem cobre todo o container */
+    background-image: url(/assets/images/woman-code.png); /* Imagem de fundo */
+    background-attachment: fixed; /* Efeito parallax */
+    border-top: 1px solid #33A8DB80; /* Linha azul transparente em cima */
+    border-bottom: 1px solid #33A8DB80; /* Linha azul transparente embaixo */
+    padding: 200px; /* Espaçamento interno grande */
 }
 
+/* Parágrafo dentro de "Transform the World" */
 #transform-world p {
-  font-size: 2rem;
-  font-weight: bold;
-  text-transform: uppercase;
-  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+    font-weight: 900; /* Muito negrito */
+    font-size: 2.5rem; /* Tamanho grande */
+    text-transform: lowercase; /* Letras minúsculas */
+    max-width: 250px; /* Largura máxima */
+    text-shadow: 3px 2px #33A8DB; /* Sombra azul no texto */
 }
 
-/* ====== PROFESSIONAL CHALLENGES ====== */
+/* Seção "Professional Challenges" */
 #professional-challenges {
-  padding: 60px 20px;
-  text-align: center;
-  background: #111;
+    text-align: center; /* Centraliza o conteúdo */
+    width: 800px; /* Largura fixa */
 }
 
-#professional-challenges h2 {
-  font-size: 2rem;
-  margin-bottom: 20px;
-}
-
-#professional-challenges img {
-  max-width: 500px;
-  width: 100%;
-  margin: 20px 0;
-}
-
-#professional-challenges p {
-  max-width: 700px;
-  margin: 0 auto;
-  font-size: 1.1rem;
-}
-
-/* ====== FOOTER ====== */
+/* Footer */
 footer {
-  background: #000;
-  border-top: 2px solid #1572B6;
-  padding: 20px;
-  text-align: center;
+    padding: 60px 0; /* Espaçamento vertical */
+    text-align: center; /* Centraliza conteúdo */
+    background-image: linear-gradient(rgba(50, 168, 219, .0), rgba(50, 168, 219, .2)); /* Gradiente suave */
+    border-top: 1px solid #33A8DB80; /* Linha azul transparente */
 }
 
+/* Logo no footer */
 footer .dio-logo {
-  width: 180px;
-  margin-bottom: 15px;
+    width: 300px; /* Largura da logo */
 }
 
-footer p {
-  font-size: 1rem;
+footer h1 {
+  color: white;
+  font-family: 'RalewayItalic';
+  text-align: center;
+  font-size: 13px; 
+
 }
 
+/* Links no footer */
 footer a {
-  color: #1572B6;
-  font-weight: bold;
-  text-decoration: none;
+    color: #33A8DB; /* Cor azul */
+    font-weight: bold; /* Negrito */
+    text-decoration: none; /* Remove sublinhado */
 }
 
-footer a:hover {
-  text-decoration: underline;
+/* Efeito hover no botão do banner */
+.banner-content button:hover {
+    transform: translateY(-3px); /* Levanta o botão ao passar o mouse */
 }
